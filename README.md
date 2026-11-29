@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,595 |
+| **Total Plays** | 12,604 |
 | **Unique Tracks** | 1,782 |
 | **Unique Artists** | 836 |
-| **Period** | November 12, 2025 - November 27, 2026 |
+| **Period** | November 12, 2025 - November 28, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -17,10 +17,10 @@
 | Rank | Artist | Plays |
 |------|------|------|
 | 1 | eńau | 1,017 |
-| 2 | Ghea Indrawari | 851 |
+| 2 | Ghea Indrawari | 852 |
 | 3 | Bernadya | 600 |
-| 4 | Nadin Amizah | 475 |
-| 5 | Tulus | 416 |
+| 4 | Nadin Amizah | 477 |
+| 5 | Tulus | 417 |
 | 6 | eńau, Ari Lesmana | 320 |
 | 7 | Hindia | 263 |
 | 8 | Sal Priadi | 240 |
@@ -35,7 +35,7 @@
 | 2 | Jiwa Yang Bersedih - Ghea Indrawari | 133 |
 | 3 | Bersamaku Akan Sedikit Susah - eńau | 129 |
 | 4 | Negara Lucu - eńau | 114 |
-| 5 | Bertaut - Nadin Amizah | 111 |
+| 5 | Bertaut - Nadin Amizah | 112 |
 | 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 101 |
 | 7 | Teramini - Ghea Indrawari | 88 |
 | 8 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 85 |
@@ -365,7 +365,8 @@
 | 24/11/2026 | 5 | Ghea Indrawari (2) | everything u are - Hindia (1) |
 | 25/11/2026 | 28 | Nadin Amizah (3) | Beranjak Dewasa - Nadin Amizah (3) |
 | 26/11/2026 | 6 | Pamungkas (2) | Berapa Kali Kita Akan Saling Memaafkan - Pamungkas (2) |
-| 27/11/2026 | 4 | Ghea Indrawari (2) | Terima Kasih Sudah Bertahan - Ghea Indrawari (1) |
+| 27/11/2026 | 5 | Ghea Indrawari (2) | Sial - Mahalini (1) |
+| 28/11/2026 | 8 | Nadin Amizah (2) | Usik - Feby Putri (1) |
 
 ---
 
