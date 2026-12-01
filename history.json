@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "timestamp": 1796126322051,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Jiwa Yang Bersedih",
+    "artist": "Ghea Indrawari",
+    "uri": "spotify:track:0sV01d2keik5bwCuW9EQpk",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2739798fbe1bd1cdf2915bd0394"
+  },
+  {
+    "timestamp": 1796126038534,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Jeda",
+    "artist": "eńau",
+    "uri": "spotify:track:6rl7dPhHuMrLNhWJPNHk7c",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2733ffad4d97a9854ef7064d10c"
+  }
+]
