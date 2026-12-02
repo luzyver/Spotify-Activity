@@ -6,21 +6,21 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,617 |
+| **Total Plays** | 12,632 |
 | **Unique Tracks** | 1,783 |
 | **Unique Artists** | 836 |
-| **Period** | November 12, 2025 - November 30, 2026 |
+| **Period** | November 12, 2025 - December 2, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
 
 | Rank | Artist | Plays |
 |------|------|------|
-| 1 | eńau | 1,025 |
-| 2 | Ghea Indrawari | 852 |
+| 1 | eńau | 1,026 |
+| 2 | Ghea Indrawari | 855 |
 | 3 | Bernadya | 600 |
-| 4 | Nadin Amizah | 477 |
-| 5 | Tulus | 417 |
+| 4 | Nadin Amizah | 478 |
+| 5 | Tulus | 419 |
 | 6 | eńau, Ari Lesmana | 321 |
 | 7 | Hindia | 263 |
 | 8 | Sal Priadi | 240 |
@@ -32,7 +32,7 @@
 | Rank | Track | Plays |
 |------|------|------|
 | 1 | Sesi Potret - eńau, Ari Lesmana | 321 |
-| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 133 |
+| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 134 |
 | 3 | Bersamaku Akan Sedikit Susah - eńau | 130 |
 | 4 | Negara Lucu - eńau | 115 |
 | 5 | Bertaut - Nadin Amizah | 112 |
@@ -368,6 +368,8 @@
 | 27/11/2026 | 5 | Ghea Indrawari (2) | Sial - Mahalini (1) |
 | 28/11/2026 | 8 | Nadin Amizah (2) | Usik - Feby Putri (1) |
 | 30/11/2026 | 13 | eńau (8) | Jangan Mati Dulu - Aldy Amis, eńau (1) |
+| 01/12/2026 | 11 | Ghea Indrawari (3) | Amnesia - Al-Ghazali (2) |
+| 02/12/2026 | 4 | Nadhif Basalamah (1) | kota ini tak sama tanpamu - Nadhif Basalamah (1) |
 
 ---
 
