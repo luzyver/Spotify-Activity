@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,632 |
+| **Total Plays** | 12,644 |
 | **Unique Tracks** | 1,783 |
 | **Unique Artists** | 836 |
-| **Period** | November 12, 2025 - December 2, 2026 |
+| **Period** | November 12, 2025 - December 3, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -17,28 +17,28 @@
 | Rank | Artist | Plays |
 |------|------|------|
 | 1 | eńau | 1,026 |
-| 2 | Ghea Indrawari | 855 |
+| 2 | Ghea Indrawari | 860 |
 | 3 | Bernadya | 600 |
 | 4 | Nadin Amizah | 478 |
 | 5 | Tulus | 419 |
-| 6 | eńau, Ari Lesmana | 321 |
+| 6 | eńau, Ari Lesmana | 322 |
 | 7 | Hindia | 263 |
 | 8 | Sal Priadi | 240 |
-| 9 | Raim Laode | 216 |
+| 9 | Raim Laode | 218 |
 | 10 | Pamungkas | 191 |
 
 ## 🎧 Top 10 Most Played Tracks (All Time)
 
 | Rank | Track | Plays |
 |------|------|------|
-| 1 | Sesi Potret - eńau, Ari Lesmana | 321 |
-| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 134 |
+| 1 | Sesi Potret - eńau, Ari Lesmana | 322 |
+| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 135 |
 | 3 | Bersamaku Akan Sedikit Susah - eńau | 130 |
 | 4 | Negara Lucu - eńau | 115 |
 | 5 | Bertaut - Nadin Amizah | 112 |
 | 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 102 |
-| 7 | Teramini - Ghea Indrawari | 88 |
-| 8 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 85 |
+| 7 | Teramini - Ghea Indrawari | 89 |
+| 8 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 86 |
 | 9 | 87 - eńau | 83 |
 | 10 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 82 |
 
@@ -369,7 +369,8 @@
 | 28/11/2026 | 8 | Nadin Amizah (2) | Usik - Feby Putri (1) |
 | 30/11/2026 | 13 | eńau (8) | Jangan Mati Dulu - Aldy Amis, eńau (1) |
 | 01/12/2026 | 11 | Ghea Indrawari (3) | Amnesia - Al-Ghazali (2) |
-| 02/12/2026 | 4 | Nadhif Basalamah (1) | kota ini tak sama tanpamu - Nadhif Basalamah (1) |
+| 02/12/2026 | 5 | Mahen (1) | Seamin Tak Seiman - Mahen (1) |
+| 03/12/2026 | 11 | Ghea Indrawari (5) | Komang - Raim Laode (2) |
 
 ---
 
