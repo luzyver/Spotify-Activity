@@ -6,22 +6,22 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,657 |
+| **Total Plays** | 12,660 |
 | **Unique Tracks** | 1,783 |
 | **Unique Artists** | 836 |
-| **Period** | November 12, 2025 - December 4, 2026 |
+| **Period** | November 12, 2025 - December 5, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
 
 | Rank | Artist | Plays |
 |------|------|------|
-| 1 | eńau | 1,028 |
+| 1 | eńau | 1,029 |
 | 2 | Ghea Indrawari | 863 |
 | 3 | Bernadya | 600 |
 | 4 | Nadin Amizah | 478 |
 | 5 | Tulus | 419 |
-| 6 | eńau, Ari Lesmana | 323 |
+| 6 | eńau, Ari Lesmana | 325 |
 | 7 | Hindia | 263 |
 | 8 | Sal Priadi | 241 |
 | 9 | Raim Laode | 219 |
@@ -31,10 +31,10 @@
 
 | Rank | Track | Plays |
 |------|------|------|
-| 1 | Sesi Potret - eńau, Ari Lesmana | 323 |
+| 1 | Sesi Potret - eńau, Ari Lesmana | 325 |
 | 2 | Jiwa Yang Bersedih - Ghea Indrawari | 136 |
 | 3 | Bersamaku Akan Sedikit Susah - eńau | 130 |
-| 4 | Negara Lucu - eńau | 115 |
+| 4 | Negara Lucu - eńau | 116 |
 | 5 | Bertaut - Nadin Amizah | 112 |
 | 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 102 |
 | 7 | Teramini - Ghea Indrawari | 89 |
@@ -371,7 +371,8 @@
 | 01/12/2026 | 11 | Ghea Indrawari (3) | Amnesia - Al-Ghazali (2) |
 | 02/12/2026 | 5 | Mahen (1) | Seamin Tak Seiman - Mahen (1) |
 | 03/12/2026 | 12 | Ghea Indrawari (5) | Komang - Raim Laode (2) |
-| 04/12/2026 | 12 | Ghea Indrawari (3) | Titik Jenuh. - eńau (2) |
+| 04/12/2026 | 13 | Ghea Indrawari (3) | Sesi Potret - eńau, Ari Lesmana (2) |
+| 05/12/2026 | 2 | eńau (1) | Negara Lucu - eńau (1) |
 
 ---
 
