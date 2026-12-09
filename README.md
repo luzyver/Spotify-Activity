@@ -6,7 +6,7 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,672 |
+| **Total Plays** | 12,673 |
 | **Unique Tracks** | 1,783 |
 | **Unique Artists** | 836 |
 | **Period** | November 12, 2025 - December 7, 2026 |
@@ -17,7 +17,7 @@
 | Rank | Artist | Plays |
 |------|------|------|
 | 1 | eńau | 1,030 |
-| 2 | Ghea Indrawari | 868 |
+| 2 | Ghea Indrawari | 869 |
 | 3 | Bernadya | 600 |
 | 4 | Nadin Amizah | 480 |
 | 5 | Tulus | 419 |
@@ -373,7 +373,7 @@
 | 03/12/2026 | 12 | Ghea Indrawari (5) | Komang - Raim Laode (2) |
 | 04/12/2026 | 13 | Ghea Indrawari (3) | Sesi Potret - eńau, Ari Lesmana (2) |
 | 05/12/2026 | 2 | eńau (1) | Negara Lucu - eńau (1) |
-| 07/12/2026 | 12 | Ghea Indrawari (5) | Bertaut - Nadin Amizah (2) |
+| 07/12/2026 | 13 | Ghea Indrawari (6) | Bertaut - Nadin Amizah (2) |
 
 ---
 
