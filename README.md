@@ -6,7 +6,7 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,683 |
+| **Total Plays** | 12,684 |
 | **Unique Tracks** | 1,783 |
 | **Unique Artists** | 836 |
 | **Period** | November 12, 2025 - December 10, 2026 |
@@ -17,7 +17,7 @@
 | Rank | Artist | Plays |
 |------|------|------|
 | 1 | eńau | 1,030 |
-| 2 | Ghea Indrawari | 874 |
+| 2 | Ghea Indrawari | 875 |
 | 3 | Bernadya | 600 |
 | 4 | Nadin Amizah | 480 |
 | 5 | Tulus | 419 |
@@ -37,7 +37,7 @@
 | 4 | Negara Lucu - eńau | 116 |
 | 5 | Bertaut - Nadin Amizah | 114 |
 | 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 102 |
-| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 90 |
+| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 91 |
 | 8 | Teramini - Ghea Indrawari | 89 |
 | 9 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 83 |
 | 10 | 87 - eńau | 83 |
@@ -374,7 +374,7 @@
 | 04/12/2026 | 13 | Ghea Indrawari (3) | Sesi Potret - eńau, Ari Lesmana (2) |
 | 05/12/2026 | 2 | eńau (1) | Negara Lucu - eńau (1) |
 | 07/12/2026 | 13 | Ghea Indrawari (6) | Bertaut - Nadin Amizah (2) |
-| 10/12/2026 | 10 | Ghea Indrawari (5) | Sesi Potret - eńau, Ari Lesmana (2) |
+| 10/12/2026 | 11 | Ghea Indrawari (6) | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari (3) |
 
 ---
 
