@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "timestamp": 1797173811129,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Satu-Satu",
+    "artist": "Idgitaf",
+    "uri": "spotify:track:3d6BjQ0QOLTzuKoOQbeGgG",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273b549a8ecdc8adc1a6b30ca85"
+  },
+  {
+    "timestamp": 1797173177508,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Jiwa Yang Bersedih",
+    "artist": "Ghea Indrawari",
+    "uri": "spotify:track:0sV01d2keik5bwCuW9EQpk",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2739798fbe1bd1cdf2915bd0394"
+  }
+]
