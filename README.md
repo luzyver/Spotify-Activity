@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,691 |
-| **Unique Tracks** | 1,783 |
-| **Unique Artists** | 836 |
-| **Period** | November 12, 2025 - December 13, 2026 |
+| **Total Plays** | 12,781 |
+| **Unique Tracks** | 1,805 |
+| **Unique Artists** | 842 |
+| **Period** | November 12, 2025 - December 15, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -19,10 +19,10 @@
 | 1 | eńau | 1,030 |
 | 2 | Ghea Indrawari | 878 |
 | 3 | Bernadya | 600 |
-| 4 | Nadin Amizah | 482 |
+| 4 | Nadin Amizah | 483 |
 | 5 | Tulus | 419 |
-| 6 | eńau, Ari Lesmana | 327 |
-| 7 | Hindia | 263 |
+| 6 | eńau, Ari Lesmana | 328 |
+| 7 | Hindia | 266 |
 | 8 | Sal Priadi | 241 |
 | 9 | Raim Laode | 221 |
 | 10 | Pamungkas | 191 |
@@ -31,7 +31,7 @@
 
 | Rank | Track | Plays |
 |------|------|------|
-| 1 | Sesi Potret - eńau, Ari Lesmana | 327 |
+| 1 | Sesi Potret - eńau, Ari Lesmana | 328 |
 | 2 | Jiwa Yang Bersedih - Ghea Indrawari | 140 |
 | 3 | Bersamaku Akan Sedikit Susah - eńau | 130 |
 | 4 | Bertaut - Nadin Amizah | 116 |
@@ -375,7 +375,9 @@
 | 05/12/2026 | 2 | eńau (1) | Negara Lucu - eńau (1) |
 | 07/12/2026 | 13 | Ghea Indrawari (6) | Bertaut - Nadin Amizah (2) |
 | 10/12/2026 | 11 | Ghea Indrawari (6) | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari (3) |
-| 13/12/2026 | 7 | Ghea Indrawari (3) | Bertaut - Nadin Amizah (2) |
+| 13/12/2026 | 8 | Ghea Indrawari (3) | Bertaut - Nadin Amizah (2) |
+| 14/12/2026 | 82 | Taylor Swift (9) | Somebody's Pleasure - Aziz Hedra (3) |
+| 15/12/2026 | 7 | Nadhif Basalamah (2) | penjaga hati - Nadhif Basalamah (2) |
 
 ---
 
