@@ -1,1 +1,83 @@
-[]
+[
+  {
+    "timestamp": 1797443783758,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Selamat (Selamat Tinggal)",
+    "artist": "Virgoun, Audy",
+    "uri": "spotify:track:5iN2kyMTTkIEogE0DvEbZO",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273dbd21bc0b35f4220357a1c66"
+  },
+  {
+    "timestamp": 1797443469657,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Secukupnya",
+    "artist": "Hindia",
+    "uri": "spotify:track:5drW6PGRxkE6MxttzVLNk5",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273d623688488865906052ef96b"
+  },
+  {
+    "timestamp": 1797443263644,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Tampar",
+    "artist": "Juicy Luicy",
+    "uri": "spotify:track:1csKczcJqOSdK8JriLMpDW",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273fadca79809c06f6afe7de0d9"
+  },
+  {
+    "timestamp": 1797443060280,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Duka",
+    "artist": "Last Child",
+    "uri": "spotify:track:3rXS2AEXNADrIFyuY3F6RJ",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273057818e4bb59fcede0e7e7d5"
+  },
+  {
+    "timestamp": 1797442689592,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Pesan Terakhir",
+    "artist": "Lyodra",
+    "uri": "spotify:track:3FwQ3RYYEekzjEeL3jdpUZ",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273d00e5994b61f1d93dafe9221"
+  },
+  {
+    "timestamp": 1797442427771,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Seandainya",
+    "artist": "Vierra",
+    "uri": "spotify:track:5NmjnghJGJRFg34KGGx8O0",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273bdc17798be456d9e4ad28dc0"
+  },
+  {
+    "timestamp": 1797442163878,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Separuh Aku",
+    "artist": "Noah",
+    "uri": "spotify:track:4sJmv194lQKWjytpaxH1Vj",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273ef9c61634ef59e7ee439dacc"
+  },
+  {
+    "timestamp": 1797441897087,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Jakarta Hari Ini",
+    "artist": "For Revenge, Stereo Wall",
+    "uri": "spotify:track:6AyBbSvcR2ZwTeR30I4jb9",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273322ce4ba8eb959ebee609fd8"
+  },
+  {
+    "timestamp": 1797430413066,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Jakarta Hari Ini",
+    "artist": "For Revenge, Stereo Wall",
+    "uri": "spotify:track:6AyBbSvcR2ZwTeR30I4jb9",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273322ce4ba8eb959ebee609fd8"
+  }
+]
