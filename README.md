@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,781 |
+| **Total Plays** | 12,798 |
 | **Unique Tracks** | 1,805 |
 | **Unique Artists** | 842 |
-| **Period** | November 12, 2025 - December 15, 2026 |
+| **Period** | November 12, 2025 - December 16, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -377,7 +377,8 @@
 | 10/12/2026 | 11 | Ghea Indrawari (6) | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari (3) |
 | 13/12/2026 | 8 | Ghea Indrawari (3) | Bertaut - Nadin Amizah (2) |
 | 14/12/2026 | 82 | Taylor Swift (9) | Somebody's Pleasure - Aziz Hedra (3) |
-| 15/12/2026 | 7 | Nadhif Basalamah (2) | penjaga hati - Nadhif Basalamah (2) |
+| 15/12/2026 | 8 | NIKI (2) | penjaga hati - Nadhif Basalamah (2) |
+| 16/12/2026 | 16 | NIKI (3) | Serana - For Revenge (2) |
 
 ---
 
