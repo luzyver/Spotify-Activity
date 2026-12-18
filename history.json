@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "timestamp": 1797559151031,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "penjaga hati",
+    "artist": "Nadhif Basalamah",
+    "uri": "spotify:track:7F4tV8SiUy6itZTdAzdafO",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2735c60335b52110564cbe57176"
+  },
+  {
+    "timestamp": 1797558890177,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "About You",
+    "artist": "The 1975",
+    "uri": "spotify:track:3hEfpBHxgieRLz4t3kLNEg",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b27300702474f8e0e2b6155d48e3"
+  }
+]
