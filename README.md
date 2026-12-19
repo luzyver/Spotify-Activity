@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,833 |
+| **Total Plays** | 12,849 |
 | **Unique Tracks** | 1,805 |
 | **Unique Artists** | 842 |
-| **Period** | November 12, 2025 - December 17, 2026 |
+| **Period** | November 12, 2025 - December 18, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -380,6 +380,7 @@
 | 15/12/2026 | 8 | NIKI (2) | penjaga hati - Nadhif Basalamah (2) |
 | 16/12/2026 | 17 | NIKI (3) | Serana - For Revenge (2) |
 | 17/12/2026 | 34 | Juicy Luicy (3) | Secukupnya - Hindia (2) |
+| 18/12/2026 | 16 | NIKI (2) | Sempurna - Andra & The Backbone (2) |
 
 ---
 
