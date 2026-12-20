@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "timestamp": 1797789407344,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Backburner",
+    "artist": "NIKI",
+    "uri": "spotify:track:4x2PkqSLtuwv53hLqq4GiY",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b27389aa3d00d339b8948374782b"
+  },
+  {
+    "timestamp": 1797788992365,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Sempurna",
+    "artist": "Andra & The Backbone",
+    "uri": "spotify:track:2UgCs0i0rNHUH2jKE5NZHE",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2730df7dec70511dd4f2e69dc34"
+  },
+  {
+    "timestamp": 1797788723398,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "penjaga hati",
+    "artist": "Nadhif Basalamah",
+    "uri": "spotify:track:7F4tV8SiUy6itZTdAzdafO",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2735c60335b52110564cbe57176"
+  },
+  {
+    "timestamp": 1797788460398,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "About You",
+    "artist": "The 1975",
+    "uri": "spotify:track:3hEfpBHxgieRLz4t3kLNEg",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b27300702474f8e0e2b6155d48e3"
+  },
+  {
+    "timestamp": 1797704489754,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Back In Black",
+    "artist": "AC/DC",
+    "uri": "spotify:track:2iEGj7kAwH7HAa5epwYwLB",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b27302df8239ad8626aa7acc144b"
+  }
+]
