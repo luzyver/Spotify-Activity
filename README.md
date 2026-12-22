@@ -6,41 +6,41 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,851 |
-| **Unique Tracks** | 1,807 |
-| **Unique Artists** | 843 |
-| **Period** | November 12, 2025 - December 20, 2026 |
+| **Total Plays** | 12,903 |
+| **Unique Tracks** | 1,808 |
+| **Unique Artists** | 844 |
+| **Period** | November 12, 2025 - December 21, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
 
 | Rank | Artist | Plays |
 |------|------|------|
-| 1 | eńau | 1,030 |
-| 2 | Ghea Indrawari | 878 |
+| 1 | eńau | 1,043 |
+| 2 | Ghea Indrawari | 887 |
 | 3 | Bernadya | 600 |
-| 4 | Nadin Amizah | 484 |
-| 5 | Tulus | 419 |
-| 6 | eńau, Ari Lesmana | 328 |
+| 4 | Nadin Amizah | 485 |
+| 5 | Tulus | 420 |
+| 6 | eńau, Ari Lesmana | 330 |
 | 7 | Hindia | 268 |
 | 8 | Sal Priadi | 241 |
-| 9 | Raim Laode | 221 |
+| 9 | Raim Laode | 222 |
 | 10 | Pamungkas | 191 |
 
 ## 🎧 Top 10 Most Played Tracks (All Time)
 
 | Rank | Track | Plays |
 |------|------|------|
-| 1 | Sesi Potret - eńau, Ari Lesmana | 328 |
-| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 140 |
-| 3 | Bersamaku Akan Sedikit Susah - eńau | 130 |
-| 4 | Bertaut - Nadin Amizah | 116 |
-| 5 | Negara Lucu - eńau | 116 |
-| 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 102 |
-| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 91 |
-| 8 | Teramini - Ghea Indrawari | 90 |
-| 9 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 83 |
-| 10 | 87 - eńau | 83 |
+| 1 | Sesi Potret - eńau, Ari Lesmana | 330 |
+| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 141 |
+| 3 | Bersamaku Akan Sedikit Susah - eńau | 131 |
+| 4 | Bertaut - Nadin Amizah | 117 |
+| 5 | Negara Lucu - eńau | 117 |
+| 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 103 |
+| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 92 |
+| 8 | Teramini - Ghea Indrawari | 91 |
+| 9 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 84 |
+| 10 | 87 - eńau | 84 |
 
 ## 📅 Daily Breakdown
 
@@ -381,7 +381,8 @@
 | 16/12/2026 | 17 | NIKI (3) | Serana - For Revenge (2) |
 | 17/12/2026 | 34 | Juicy Luicy (3) | Secukupnya - Hindia (2) |
 | 18/12/2026 | 16 | NIKI (2) | Sempurna - Andra & The Backbone (2) |
-| 20/12/2026 | 2 | Kitty Kallen, Harry James (1) | It's Been a Long, Long Time (with Harry James & His Orchestra) - Kitty Kallen, Harry James (1) |
+| 20/12/2026 | 3 | AC/DC (1) | Back In Black - AC/DC (1) |
+| 21/12/2026 | 51 | eńau (13) | Sesi Potret - eńau, Ari Lesmana (2) |
 
 ---
 
