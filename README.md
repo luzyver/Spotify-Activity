@@ -6,7 +6,7 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,903 |
+| **Total Plays** | 12,904 |
 | **Unique Tracks** | 1,808 |
 | **Unique Artists** | 844 |
 | **Period** | November 12, 2025 - December 21, 2026 |
@@ -382,7 +382,7 @@
 | 17/12/2026 | 34 | Juicy Luicy (3) | Secukupnya - Hindia (2) |
 | 18/12/2026 | 16 | NIKI (2) | Sempurna - Andra & The Backbone (2) |
 | 20/12/2026 | 3 | AC/DC (1) | Back In Black - AC/DC (1) |
-| 21/12/2026 | 51 | eńau (13) | Sesi Potret - eńau, Ari Lesmana (2) |
+| 21/12/2026 | 52 | eńau (13) | Sesi Potret - eńau, Ari Lesmana (2) |
 
 ---
 
