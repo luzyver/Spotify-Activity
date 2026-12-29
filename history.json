@@ -1,5 +1,122 @@
 [
   {
+    "timestamp": 1798555665199,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Pura Pura Lupa",
+    "artist": "Mahen",
+    "uri": "spotify:track:48x5fpsRMinILFWmbidU10",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273a1d20ea063bdfe3f4989bdee"
+  },
+  {
+    "timestamp": 1798555417734,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Bernaung - From \"Setetes Embun Cinta Niyala\"",
+    "artist": "Feby Putri",
+    "uri": "spotify:track:16Q9MOCDYgrgjEHx6Hx2rv",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273cf113d0a02a80a88ebe9c12c"
+  },
+  {
+    "timestamp": 1798555218534,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Tak Segampang Itu",
+    "artist": "Anggi Marito",
+    "uri": "spotify:track:0Y0xIGcTjb5EFHHYrJIGIk",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273a1d74b65a15714b66bcc6cb5"
+  },
+  {
+    "timestamp": 1798554986932,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Jatuh Suka",
+    "artist": "Tulus",
+    "uri": "spotify:track:6PqWdGIYq5xdLaa4zCZfRp",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273d34a0632f6861e8875d6899b"
+  },
+  {
+    "timestamp": 1798554751430,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Sesi Potret",
+    "artist": "eńau, Ari Lesmana",
+    "uri": "spotify:track:4xoY4lZNoTjEuHsSmhgF1G",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273172768978c7f929803ad7e8b"
+  },
+  {
+    "timestamp": 1798554507932,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Kau Rumahku",
+    "artist": "raissa anggiani",
+    "uri": "spotify:track:7nQoDLkzCcoIpKPQt3eCdN",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b27332fa5c23a5c1cf200134e540"
+  },
+  {
+    "timestamp": 1798554232161,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Masa ini, Nanti, dan Masa Indah Lainnya",
+    "artist": "Nuca",
+    "uri": "spotify:track:3TTZfjYqhTowNALncAmY5v",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b27372efdd27a433732ba1ab6269"
+  },
+  {
+    "timestamp": 1798553955710,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Cincin",
+    "artist": "Hindia",
+    "uri": "spotify:track:7J0isBrUxhIYZVdrBOOlIh",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273d58121433ea3e6c4822ac494"
+  },
+  {
+    "timestamp": 1798553688875,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Dirimu Yang Dulu",
+    "artist": "Anggis Devaki",
+    "uri": "spotify:track:3GIiXoibZNOxoB4QJ0b8UR",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273d7105ffabf2ff9ddd265eab1"
+  },
+  {
+    "timestamp": 1798553447633,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Rasa Cinta Ini",
+    "artist": "Ghea Indrawari",
+    "uri": "spotify:track:6zxacya3lkUHMT7wmbIioe",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2735212e338a604d8fff1176165"
+  },
+  {
+    "timestamp": 1798553205786,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "bergema sampai selamanya",
+    "artist": "Nadhif Basalamah",
+    "uri": "spotify:track:0ql6fgz8qk0pAEKrGeSppJ",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273f3e3f888fbfcc916ecce50a9"
+  },
+  {
+    "timestamp": 1798553006733,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Manusia Paling Bahagia",
+    "artist": "Ghea Indrawari",
+    "uri": "spotify:track:0h9Qx3231bvaowQjtR7eR2",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2739798fbe1bd1cdf2915bd0394"
+  },
+  {
+    "timestamp": 1798552793730,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Ruang Baru",
+    "artist": "Barsena Bestandhi",
+    "uri": "spotify:track:1hY73ezlX6Lv9egJv2vaTn",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b2731492171cba5bd7087eb9fa94"
+  },
+  {
     "timestamp": 1798552554797,
     "user": "Rezz",
     "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
