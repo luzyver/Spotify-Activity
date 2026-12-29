@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,943 |
-| **Unique Tracks** | 1,823 |
-| **Unique Artists** | 846 |
-| **Period** | November 12, 2025 - December 26, 2026 |
+| **Total Plays** | 12,974 |
+| **Unique Tracks** | 1,828 |
+| **Unique Artists** | 848 |
+| **Period** | November 12, 2025 - December 28, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -384,6 +384,7 @@
 | 20/12/2026 | 3 | AC/DC (1) | Back In Black - AC/DC (1) |
 | 21/12/2026 | 52 | eńau (13) | Sesi Potret - eńau, Ari Lesmana (2) |
 | 26/12/2026 | 39 | Musik Relaksasi ID (18) | Backburner - NIKI (2) |
+| 28/12/2026 | 31 | Musik Relaksasi ID (23) | Tenangkan Badai di Pikiranmu - Musik Relaksasi ID, Hariseno (1) |
 
 ---
 
