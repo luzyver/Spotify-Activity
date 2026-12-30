@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 12,974 |
-| **Unique Tracks** | 1,828 |
-| **Unique Artists** | 848 |
-| **Period** | November 12, 2025 - December 28, 2026 |
+| **Total Plays** | 13,038 |
+| **Unique Tracks** | 1,829 |
+| **Unique Artists** | 849 |
+| **Period** | November 12, 2025 - December 29, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -17,29 +17,29 @@
 | Rank | Artist | Plays |
 |------|------|------|
 | 1 | eńau | 1,043 |
-| 2 | Ghea Indrawari | 892 |
+| 2 | Ghea Indrawari | 903 |
 | 3 | Bernadya | 600 |
-| 4 | Nadin Amizah | 485 |
-| 5 | Tulus | 420 |
-| 6 | eńau, Ari Lesmana | 331 |
-| 7 | Hindia | 268 |
-| 8 | Sal Priadi | 241 |
-| 9 | Raim Laode | 222 |
+| 4 | Nadin Amizah | 486 |
+| 5 | Tulus | 421 |
+| 6 | eńau, Ari Lesmana | 332 |
+| 7 | Hindia | 269 |
+| 8 | Sal Priadi | 242 |
+| 9 | Raim Laode | 223 |
 | 10 | Pamungkas | 191 |
 
 ## 🎧 Top 10 Most Played Tracks (All Time)
 
 | Rank | Track | Plays |
 |------|------|------|
-| 1 | Sesi Potret - eńau, Ari Lesmana | 331 |
-| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 142 |
+| 1 | Sesi Potret - eńau, Ari Lesmana | 332 |
+| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 143 |
 | 3 | Bersamaku Akan Sedikit Susah - eńau | 131 |
 | 4 | Bertaut - Nadin Amizah | 117 |
 | 5 | Negara Lucu - eńau | 117 |
 | 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 103 |
-| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 93 |
-| 8 | Teramini - Ghea Indrawari | 92 |
-| 9 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 84 |
+| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 94 |
+| 8 | Teramini - Ghea Indrawari | 93 |
+| 9 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 85 |
 | 10 | 87 - eńau | 84 |
 
 ## 📅 Daily Breakdown
@@ -385,6 +385,7 @@
 | 21/12/2026 | 52 | eńau (13) | Sesi Potret - eńau, Ari Lesmana (2) |
 | 26/12/2026 | 39 | Musik Relaksasi ID (18) | Backburner - NIKI (2) |
 | 28/12/2026 | 31 | Musik Relaksasi ID (23) | Tenangkan Badai di Pikiranmu - Musik Relaksasi ID, Hariseno (1) |
+| 29/12/2026 | 64 | Musik Relaksasi ID (25) | Melangitkanmu - Ghea Indrawari (2) |
 
 ---
 
