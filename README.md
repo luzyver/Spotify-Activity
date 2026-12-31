@@ -6,7 +6,7 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 13,038 |
+| **Total Plays** | 13,039 |
 | **Unique Tracks** | 1,829 |
 | **Unique Artists** | 849 |
 | **Period** | November 12, 2025 - December 29, 2026 |
@@ -385,7 +385,7 @@
 | 21/12/2026 | 52 | eńau (13) | Sesi Potret - eńau, Ari Lesmana (2) |
 | 26/12/2026 | 39 | Musik Relaksasi ID (18) | Backburner - NIKI (2) |
 | 28/12/2026 | 31 | Musik Relaksasi ID (23) | Tenangkan Badai di Pikiranmu - Musik Relaksasi ID, Hariseno (1) |
-| 29/12/2026 | 64 | Musik Relaksasi ID (25) | Melangitkanmu - Ghea Indrawari (2) |
+| 29/12/2026 | 65 | Musik Relaksasi ID (25) | Melangitkanmu - Ghea Indrawari (2) |
 
 ---
 
