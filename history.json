@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "timestamp": 1798824782746,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Di Akhir Perang",
+    "artist": "Nadin Amizah",
+    "uri": "spotify:track:1tqPw8Hf88h24Bpt2SzuYE",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b27394847679fe7b10e27d9803f5"
+  },
+  {
+    "timestamp": 1798824509440,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Menerima Luka",
+    "artist": "Natasya Sabella",
+    "uri": "spotify:track:5ohhUOosF2Ap8wsk1adLI8",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273666b93e07f4a5ef345e83fe1"
+  },
+  {
+    "timestamp": 1798824280844,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Kita Lewati Berdua",
+    "artist": "Overnight",
+    "uri": "spotify:track:704I5f8yKt0ekmwl0Od8vc",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273ba98a4545f17d964758c9122"
+  },
+  {
+    "timestamp": 1798824040746,
+    "user": "Rezz",
+    "userId": "spotify:user:31ilktz5fqv575vybtkzthcniyqu",
+    "track": "Pesan Terakhir",
+    "artist": "Lyodra",
+    "uri": "spotify:track:3FwQ3RYYEekzjEeL3jdpUZ",
+    "imageUrl": "https://i.scdn.co/image/ab67616d0000b273d00e5994b61f1d93dafe9221"
+  }
+]
