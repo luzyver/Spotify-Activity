@@ -6,10 +6,10 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 13,039 |
+| **Total Plays** | 13,063 |
 | **Unique Tracks** | 1,829 |
 | **Unique Artists** | 849 |
-| **Period** | November 12, 2025 - December 29, 2026 |
+| **Period** | November 12, 2025 - December 31, 2026 |
 | **Storage** | Supabase |
 
 ## 🎤 Top 10 Artists (All Time)
@@ -17,30 +17,30 @@
 | Rank | Artist | Plays |
 |------|------|------|
 | 1 | eńau | 1,043 |
-| 2 | Ghea Indrawari | 903 |
+| 2 | Ghea Indrawari | 911 |
 | 3 | Bernadya | 600 |
-| 4 | Nadin Amizah | 486 |
-| 5 | Tulus | 421 |
-| 6 | eńau, Ari Lesmana | 332 |
+| 4 | Nadin Amizah | 487 |
+| 5 | Tulus | 422 |
+| 6 | eńau, Ari Lesmana | 333 |
 | 7 | Hindia | 269 |
-| 8 | Sal Priadi | 242 |
-| 9 | Raim Laode | 223 |
+| 8 | Sal Priadi | 243 |
+| 9 | Raim Laode | 224 |
 | 10 | Pamungkas | 191 |
 
 ## 🎧 Top 10 Most Played Tracks (All Time)
 
 | Rank | Track | Plays |
 |------|------|------|
-| 1 | Sesi Potret - eńau, Ari Lesmana | 332 |
-| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 143 |
+| 1 | Sesi Potret - eńau, Ari Lesmana | 333 |
+| 2 | Jiwa Yang Bersedih - Ghea Indrawari | 144 |
 | 3 | Bersamaku Akan Sedikit Susah - eńau | 131 |
-| 4 | Bertaut - Nadin Amizah | 117 |
+| 4 | Bertaut - Nadin Amizah | 118 |
 | 5 | Negara Lucu - eńau | 117 |
 | 6 | Sudah Tahu Tuhan Kita Berbeda - eńau, Momo | 103 |
-| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 94 |
-| 8 | Teramini - Ghea Indrawari | 93 |
-| 9 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 85 |
-| 10 | 87 - eńau | 84 |
+| 7 | Setengah Mati - From "Bila Esok Ibu Tiada" - Ghea Indrawari | 95 |
+| 8 | Teramini - Ghea Indrawari | 94 |
+| 9 | Terima Kasih Sudah Bertahan - Ghea Indrawari | 86 |
+| 10 | Kembali Pulang - Suara Kayu, Feby Putri | 84 |
 
 ## 📅 Daily Breakdown
 
@@ -386,6 +386,7 @@
 | 26/12/2026 | 39 | Musik Relaksasi ID (18) | Backburner - NIKI (2) |
 | 28/12/2026 | 31 | Musik Relaksasi ID (23) | Tenangkan Badai di Pikiranmu - Musik Relaksasi ID, Hariseno (1) |
 | 29/12/2026 | 65 | Musik Relaksasi ID (25) | Melangitkanmu - Ghea Indrawari (2) |
+| 31/12/2026 | 24 | Ghea Indrawari (8) | Titik Nadir (feat. Monita Tahalea) - Kahitna, Monita Tahalea (1) |
 
 ---
 
