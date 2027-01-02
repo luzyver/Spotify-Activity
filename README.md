@@ -6,7 +6,7 @@
 
 | Metric | Value |
 |------|------|
-| **Total Plays** | 13,063 |
+| **Total Plays** | 13,064 |
 | **Unique Tracks** | 1,829 |
 | **Unique Artists** | 849 |
 | **Period** | November 12, 2025 - December 31, 2026 |
@@ -386,7 +386,7 @@
 | 26/12/2026 | 39 | Musik Relaksasi ID (18) | Backburner - NIKI (2) |
 | 28/12/2026 | 31 | Musik Relaksasi ID (23) | Tenangkan Badai di Pikiranmu - Musik Relaksasi ID, Hariseno (1) |
 | 29/12/2026 | 65 | Musik Relaksasi ID (25) | Melangitkanmu - Ghea Indrawari (2) |
-| 31/12/2026 | 24 | Ghea Indrawari (8) | Titik Nadir (feat. Monita Tahalea) - Kahitna, Monita Tahalea (1) |
+| 31/12/2026 | 25 | Ghea Indrawari (8) | Pesan Terakhir - Lyodra (1) |
 
 ---
 
